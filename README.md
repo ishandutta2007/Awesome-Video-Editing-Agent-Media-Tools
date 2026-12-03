@@ -140,40 +140,40 @@ Thank you for exploring this curated list! 🙏 If you found it helpful, please 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Remotion](https://github.com/remotion-dev/remotion)** [![GitHub stars](https://img.shields.io/github/stars/remotion-dev/remotion?style=social&color=white)](https://github.com/remotion-dev/remotion/stargazers)  
+- **[Remotion](https://github.com/remotion-dev/remotion)** [![GitHub_Stars](https://img.shields.io/github/stars/remotion-dev/remotion?style=social&color=white)](https://github.com/remotion-dev/remotion/stargazers)  
   Programmatic video creation framework in React. Enables developers and AI agents to render data-driven videos, dynamic captions, and motion graphics using code and server-side rendering.
 
-- **[LosslessCut](https://github.com/mifi/lossless-cut)** [![GitHub stars](https://img.shields.io/github/stars/mifi/lossless-cut?style=social&color=white)](https://github.com/mifi/lossless-cut/stargazers)  
+- **[LosslessCut](https://github.com/mifi/lossless-cut)** [![GitHub_Stars](https://img.shields.io/github/stars/mifi/lossless-cut?style=social&color=white)](https://github.com/mifi/lossless-cut/stargazers)  
   Cross-platform FFmpeg GUI for ultra-fast, lossless trimming and cutting of video, audio, and subtitle tracks without re-encoding.
 
-- **[Shotcut](https://github.com/mltframework/shotcut)** [![GitHub stars](https://img.shields.io/github/stars/mltframework/shotcut?style=social&color=white)](https://github.com/mltframework/shotcut/stargazers)  
+- **[Shotcut](https://github.com/mltframework/shotcut)** [![GitHub_Stars](https://img.shields.io/github/stars/mltframework/shotcut?style=social&color=white)](https://github.com/mltframework/shotcut/stargazers)  
   Free, open-source cross-platform non-linear video editor using FFmpeg for format support, with OpenGL GPU processing and multi-track timeline editing. The most mature traditional open-source NLE available.
 
-- **[ffmpeg-skill (kajisho5)](https://github.com/kajisho5/ffmpeg-skill)** [![GitHub stars](https://img.shields.io/github/stars/kajisho5/ffmpeg-skill?style=social&color=white)](https://github.com/kajisho5/ffmpeg-skill/stargazers)  
+- **[ffmpeg-skill (kajisho5)](https://github.com/kajisho5/ffmpeg-skill)** [![GitHub_Stars](https://img.shields.io/github/stars/kajisho5/ffmpeg-skill?style=social&color=white)](https://github.com/kajisho5/ffmpeg-skill/stargazers)  
   Local video editor designed specifically for **coding agents** (Claude Code, Cursor, Codex, Gemini CLI). Provides 42 FFmpeg tools with a machine-readable contract, MCP server, and typed commands for cuts, captions, reframing, loudness, and platform exports. No cloud, no API keys; requires FFmpeg 6.1+ on PATH. Notable for **lossless cuts that snap to keyframes** with MP4 edit list handling and smart re-encoding for frame-exact cuts.
 
-- **[OpenShot](https://github.com/OpenShot/openshot-qt)** [![GitHub stars](https://img.shields.io/github/stars/OpenShot/openshot-qt?style=social&color=white)](https://github.com/OpenShot/openshot-qt/stargazers)  
+- **[OpenShot](https://github.com/OpenShot/openshot-qt)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenShot/openshot-qt?style=social&color=white)](https://github.com/OpenShot/openshot-qt/stargazers)  
   Cross-platform open-source video editor (GPL-3) built with Python, Qt, and libopenshot, offering keyframe animations, unlimited tracks, and 3D title rendering.
 
-- **[Kdenlive](https://github.com/KDE/kdenlive)** [![GitHub stars](https://img.shields.io/github/stars/KDE/kdenlive?style=social&color=white)](https://github.com/KDE/kdenlive/stargazers)  
+- **[Kdenlive](https://github.com/KDE/kdenlive)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/kdenlive?style=social&color=white)](https://github.com/KDE/kdenlive/stargazers)  
   Feature-rich open-source non-linear video editor from KDE (GPL-3) built on the MLT framework and FFmpeg, supporting proxy editing, multi-track timelines, and keyframeable effects.
 
-- **[Flowblade](https://github.com/jliljebl/flowblade)** [![GitHub stars](https://img.shields.io/github/stars/jliljebl/flowblade?style=social&color=white)](https://github.com/jliljebl/flowblade/stargazers)  
+- **[Flowblade](https://github.com/jliljebl/flowblade)** [![GitHub_Stars](https://img.shields.io/github/stars/jliljebl/flowblade?style=social&color=white)](https://github.com/jliljebl/flowblade/stargazers)  
   Multitrack non-linear editor for Linux (GPL-3), designed for fast and precise editing with automatic clip placement and trim-based fine-tuning.
 
-- **[JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit)** [![GitHub stars](https://img.shields.io/github/stars/jd-opensource/JoyAI-Video-Edit?style=social&color=white)](https://github.com/jd-opensource/JoyAI-Video-Edit/stargazers)  
+- **[JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit)** [![GitHub_Stars](https://img.shields.io/github/stars/jd-opensource/JoyAI-Video-Edit?style=social&color=white)](https://github.com/jd-opensource/JoyAI-Video-Edit/stargazers)  
   Real-time instruction-guided video editing via autoregressive diffusion (Apache-2.0); supports streaming edits at 30 FPS 720p on high-end GPUs, but is a generative model rather than a timeline editor.
 
-- **[Videomass](https://github.com/jeanslack/Videomass)** [![GitHub stars](https://img.shields.io/github/stars/jeanslack/Videomass?style=social&color=white)](https://github.com/jeanslack/Videomass/stargazers)  
+- **[Videomass](https://github.com/jeanslack/Videomass)** [![GitHub_Stars](https://img.shields.io/github/stars/jeanslack/Videomass?style=social&color=white)](https://github.com/jeanslack/Videomass/stargazers)  
   Cross-platform GUI for FFmpeg, useful for users who want FFmpeg's power without command-line construction.
 
-- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** [![GitHub stars](https://img.shields.io/github/stars/KyaniteLabs/kinocut?style=social&color=white)](https://github.com/KyaniteLabs/kinocut/stargazers)  
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** [![GitHub_Stars](https://img.shields.io/github/stars/KyaniteLabs/kinocut?style=social&color=white)](https://github.com/KyaniteLabs/kinocut/stargazers)  
   Guardrailed video editing **MCP server** for AI agents (Apache-2.0). Wraps FFmpeg with typed tools, preflight validation, **Video Receipt** provenance, and quality/release checkpoints. Supports repurposing (Shorts/Reels/TikTok), podcast cuts, and agent-driven media in CI. Runs locally on macOS, Linux, and Windows; not a hosted cloud editor or untyped FFmpeg shell wrapper.
 
-- **[FreeFrame](https://github.com/techiebutler/freeframe)** [![GitHub stars](https://img.shields.io/github/stars/techiebutler/freeframe?style=social&color=white)](https://github.com/techiebutler/freeframe/stargazers)  
+- **[FreeFrame](https://github.com/techiebutler/freeframe)** [![GitHub_Stars](https://img.shields.io/github/stars/techiebutler/freeframe?style=social&color=white)](https://github.com/techiebutler/freeframe/stargazers)  
   Self-hostable, open-source **media review platform** positioned as a Frame.io alternative (MIT). Frame-accurate timecoded comments, annotations, approval workflows, version compare (side-by-side or wipe slider), guest commenting via share links, and **export to NLE** (DaVinci Resolve EDL, Final Cut Pro FCPXML, Premiere XML, CSV). Docker Compose deployment with optional NVIDIA GPU acceleration.
 
-- **[ShortsFlow](https://github.com/ghost1412/shortsflow)** [![GitHub stars](https://img.shields.io/github/stars/ghost1412/shortsflow?style=social&color=white)](https://github.com/ghost1412/shortsflow/stargazers)  
+- **[ShortsFlow](https://github.com/ghost1412/shortsflow)** [![GitHub_Stars](https://img.shields.io/github/stars/ghost1412/shortsflow?style=social&color=white)](https://github.com/ghost1412/shortsflow/stargazers)  
   Self-hosted **OpusClip alternative** (MIT). Paste a podcast or YouTube link, get captioned 9:16 Shorts with local Whisper transcription, LLM hook scoring, face-tracked reframing, and Remotion spring captions. No watermark, no credit caps; video stays on your machine. One-click Windows installer or `pip install shortsflow[clip]`.
 
 
