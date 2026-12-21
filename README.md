@@ -178,6 +178,9 @@ Thank you for exploring this curated list! 🙏 If you found it helpful, please 
 
 
 
+- **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** [![GitHub_Stars](https://img.shields.io/github/stars/AceDataCloud/MaestroMCP?style=social&color=white)](https://github.com/AceDataCloud/MaestroMCP/stargazers)
+  MIT-licensed MCP server for producing a narrated cut from a brief and reference media, then revising or extending it by task ID through the metered Ace Data Cloud API.
+
 **Frameworks for building custom systems**: For **agent-driven editing pipelines**, combine **ffmpeg-skill** (typed tool surface with contract validation) or **Kinocut** (guardrailed MCP server with Video Receipts) as the editing engine. For **clip repurposing from long-form content**, **ShortsFlow** provides the complete pipeline (transcription → hook scoring → reframing → captions). For **collaborative review**, **FreeFrame** handles frame-accurate comments and NLE export. For traditional timeline editing with full manual control, **Shotcut** or **Flowblade** are the mature open-source NLEs.
 
 
